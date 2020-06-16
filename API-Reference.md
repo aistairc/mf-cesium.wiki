@@ -1,4 +1,4 @@
-### STINUUM
+# STINUUM
 
 ```js
 var viewer = new Cesium.Viewer;
@@ -8,7 +8,7 @@ var stinuum = new Stinuum(viewer)
 | ---------- | :--------- | :---------- | :---------- |
 |   viewer  |  Cesium.Viewer   |        |  Cesium.Viewer of a Cesium Application.     |
 
-#### Members
+## Members
 
 * __viewer__ : [Cesium.Viewer](https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html)
 
@@ -68,7 +68,7 @@ To Get the path of MovingFeatures. It is made using the temporalGeometry and czm
 To Get the movement data from the MovingFeature. It is made using the temporalGeometry and [czml](https://github.com/AnalyticalGraphicsInc/czml-writer) format.
 
 
-#### Methods
+## Methods
 
 * __changeMode(mode)__
 

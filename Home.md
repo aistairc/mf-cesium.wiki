@@ -8,6 +8,5 @@ STINUUM is a JavaScript library to visualize and analyze moving objects on Cesiu
 
 ## Information
 
-* [README](README.MD)
 * [Stinuum Web Manual](Stinuum-Web-Manual)
 * [API Reference](API-Reference)

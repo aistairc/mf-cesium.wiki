@@ -184,7 +184,7 @@ $ node app.js
     + If clicking the _**"SERVER"**_ button, the browser moves to the data selection page (localhost:8080/dataSelect), where users can select MF-Collection data from the MF server.
     + If users didn't log in before, the browser moves to log in page (localhost:8080/).
   
-![Server](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/Server.png)
+![Server](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-1.png)
 
 ***
 
@@ -200,12 +200,11 @@ $ node app.js
   
     + Firstly, enter a getting value of MF-Collection to import and click the _**"GET Server Data"**_ button.
   
-        + The minimum of the getting value is 1.
-        + The maximum of the getting value is 1000.
+        + The default getting value is 5.
   
     + If it succeeds, the result is added to the bottom table.
   
-![get](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get.png)
+![server-2](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-2.png)
 
 ***
 
@@ -223,7 +222,7 @@ $ node app.js
 - Click the _**"Send Data"**_ button to sends the selected column values ​​to the main page (localhost:8080/main)
   
   
-![get2](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get2.png)
+![server-3](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-3.png)
 
 ***
 
@@ -242,13 +241,13 @@ $ node app.js
     + The temporalGeometry of selected MovingFeature visualized on the map.
     + The temporalProperties of selected MovingFeature can view via clicking the Graph and Image button.
   
-  ![get3](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get3.png)
+  ![server-4](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-4.png)
 
 ***
 
 
 ## 2.4. Get additional MovingFeatures
   
-- When the _**"ADD"**_ button is clicked, an additional 10 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#24-Get-MovingFeature-list)).
+- When the _**"ADD"**_ button is clicked, an additional 5 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#24-Get-MovingFeature-list)).
   
-  ![get5](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get5.png)
+  ![server-5](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-5.png)

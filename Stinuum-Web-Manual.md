@@ -177,4 +177,78 @@ $ node app.js
 
 ***
 
+## 1.10. Server
+  
+- The Server function provides a button for getting the MovingFeatureCollection (MF-Collection) data list from MF Server.
+  
+    + If clicking the _**"SERVER"**_ button, the browser moves to the data selection page (localhost:8080/dataSelect), where users can select MF-Collection data from the MF server.
+    + If users didn't log in before, the browser moves to log in page (localhost:8080/).
+  
+![Server](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/Server.png)
 
+***
+
+## 2. Stinuum Server
+
+- If users can connect to the MF-Server, Stinuum can get to MF data from MF-Server by [MF-API](https://github.com/aistairc/mf-api)
+
+***
+
+## 2.1. Get the MF-Collection
+  
+- In the data selection page (localhost:8080/dataSelect), users can communicate with the server to get the MF-Collection
+  
+    + Firstly, enter a getting value of MF-Collection to import and click the _**"GET Server Data"**_ button.
+  
+        + The minimum of the getting value is 1.
+        + The maximum of the getting value is 1000.
+  
+    + If it succeeds, the result is added to the bottom table.
+  
+![get](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get.png)
+
+***
+
+## 2.2. Send the MF-Collection data to the main page
+
+- Select one or more columns that users need to get the MovingFeature data and then enter the number of MovingFeatures.
+  
+    + The order of the MovingFeature list is ascending order depends on the _**"Number"**_ value.
+  
+- The sampling count shall be number between **1** to **1000**.
+  
+    + The sampling count means that the number of MovingFeature getting from a selected MF-Collection.
+    + If the count of MoingFeature is over then the sampling count, it gets from the front of the MovingFeature list.
+  
+- Click the _**"Send Data"**_ button to sends the selected column values ​​to the main page (localhost:8080/main)
+  
+  
+![get2](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get2.png)
+
+***
+
+## 2.3. Get MovingFeature list
+  
+- Baed on MF-Collection data getting from MF-Server, the main page displays a list of MF-Collection title.
+  
+    + Select one or more the titles and then click the _**"SHOW"**_ button to get the MovingFeature data list.
+  
+- Add the MF-Collection data to the Collection Layer (detail describe in 1.2 Layers).
+  
+- When users click on an item in the Collection Layer, it adds a list of MovingFeatures in the Feature Layer.
+  
+- When users click on an item (MovingFeature) in the Feature Layer, 
+  
+    + The temporalGeometry of selected MovingFeature visualized on the map.
+    + The temporalProperties of selected MovingFeature can view via clicking the Graph and Image button.
+  
+  ![get3](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get3.png)
+
+***
+
+
+## 2.4. Get additional MovingFeatures
+  
+- When the _**"ADD"**_ button is clicked, an additional 10 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#24-Get-MovingFeature-list)).
+  
+  ![get5](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/get5.png)

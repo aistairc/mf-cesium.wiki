@@ -203,9 +203,9 @@ $ node app.js
 
 - In the data selection page (localhost:8080/dataSelect), users can communicate with the server to get the MF-Collection
 
-    + Firstly, enter a getting value of MF-Collection to import and click the _**"GET Server Data"**_ button.
+    + Click the _**"GET MFCollection"**_ button.
 
-        + The default getting value is 5.
+        + Receive the whole data of MovingFeature Collection from MF-Server
 
     + If it succeeds, the result is added to the bottom table.
 
@@ -219,8 +219,8 @@ $ node app.js
 
     + The order of the MovingFeature list is ascending order depends on the _**"Number"**_ value.
 
-- The sampling count shall be number between **1** to **1000**.
-
+- The sampling count shall be **5**.
+    
     + The sampling count means that the number of MovingFeature getting from a selected MF-Collection.
     + If the count of MoingFeature is over then the sampling count, it gets from the front of the MovingFeature list.
 

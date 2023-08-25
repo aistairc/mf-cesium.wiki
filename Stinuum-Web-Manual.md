@@ -37,7 +37,7 @@ $ node app.js
 
 - The features of Stinuum main are shown below figure
 
-![Main](https://github.com/aistairc/mf-cesium/tree/mf-cesium_api/Stinuum%20Web/documents/image/Main.png)
+![Main](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Main.png)
 
 ***
 

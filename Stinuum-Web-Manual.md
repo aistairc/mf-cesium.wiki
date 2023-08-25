@@ -253,6 +253,6 @@ $ node app.js
 
 ## 2.4. Get additional MovingFeatures
   
-- When the _**"ADD"**_ button is clicked, an additional 5 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#24-Get-MovingFeature-list)).
+- When the _**"ADD"**_ button is clicked, an additional 5 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#23-Get-MovingFeature-list)).
   
   ![server-5](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-5.png)

@@ -21,7 +21,12 @@ $ node app.js
    1.7\. [Rader](#17-ader)  
    1.8\. [Image](#18-Image)  
    1.9\. [Text](#19-Text)  
-
+   1.10\. [Server](#110-Server)  
+2. [Stinuum Server](#2-Stinuum-Serve)  
+   2.1\. [Get the MF-Collection](#22-Get-the-MF-Collection)  
+   2.2\. [Send the MF-Collection data to main page](#23-Send-the-MF-Collection-data-to-main-page)  
+   2.3\. [Get MovingFeature list](#24-Get-MovingFeature-list)  
+   2.4\. [Get additional MovingFeatures](#25-Get-additional-MovingFeatures)  
 ***
 
 ## 1. Stinuum Main

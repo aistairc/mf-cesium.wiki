@@ -18,22 +18,22 @@ $ node app.js
    1.4\. [SceneModePicker](#14-SceneModePicker)  
    1.5\. [Graph](#15-Graph)  
    1.6\. [Slice](#16-Slice)  
-   1.7\. [Rader](#17-ader)  
+   1.7\. [Rader](#17-Rader)  
    1.8\. [Image](#18-Image)  
-   1.9\. [Text](#19-Text)  
-   1.10\. [Server](#110-Server)
-2. [Stinuum Server](#2-Stinuum-Serve)  
-   2.1\. [Get the MF-Collection](#21-Get-the-MF-Collection)  
-   2.2\. [Send the MF-Collection data to main page](#22-Send-the-MF-Collection-data-to-main-page)  
-   2.3\. [Get MovingFeature list](#23-Get-MovingFeature-list)  
-   2.4\. [Get additional MovingFeatures](#24-Get-additional-MovingFeatures)
+   1.9\. [Text](#19-Text)
+2. [Stinuum Server](#2-Stinuum-Server)  
+   2.1\. [Server](#21-Server)  
+   2.2\. [Get the MovingFeatureCollection](#22-Get-the-MovingFeatureCollection)  
+   2.3\. [Send the MovingFeatureCollection data to main page](#23-Send-the-MovingFeatureCollection-data-to-main-page)  
+   2.4\. [Get MovingFeature list](#24-Get-MovingFeature-list)  
+   2.5\. [Get additional MovingFeatures](#25-Get-additional-MovingFeatures)
 ***
 
 ## 1. Stinuum Main
 
-- Stinuum main can visualize based on CesiumJS with the MF-JSON document
+- Stinuum main can visualize based on CesiumJS with the MovingFeature-JSON document
 
-- Stinuum main can use without connecting to the MF-Server
+- Stinuum main can use without connecting to the MovingFeature-Server
 
 - The features of Stinuum main are shown below figure
 
@@ -43,12 +43,12 @@ $ node app.js
 
 ## 1.1. Upload
 
-- The Upload function uploads the MF-JSON file to using in Stinuum
+- The Upload function uploads the MovingFeature-JSON file to using in Stinuum
 
 - Users can use it as below steps:
 
     + Click the _**"UPLOAD"**_ button
-    + Drag and drop your MF-JSON file on the dropbox area
+    + Drag and drop your MovingFeature-JSON file on the dropbox area
 
   ![Upload](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/Upload.png)
 
@@ -62,7 +62,7 @@ $ node app.js
 
 ### Collection Layer
 
-- When uploading a file, the MF-JSON's _**"name"**_ property value is added to the Collection Layer.
+- When uploading a file, the MovingFeature-JSON's _**"name"**_ property value is added to the Collection Layer.
 
     + If the _**"name"**_ property does not exist, it is displayed as the file name
 
@@ -111,11 +111,11 @@ $ node app.js
 
 ## 1.5. Graph
 
-- The Graph function provides a button for showing graphs according to the ParametricValues ​​data in temporalProperties of MF-JSON.
+- The Graph function provides a button for showing graphs according to the ParametricValues ​​data in temporalProperties of MovingFeature-JSON.
 
     + Click the _**"GRAPH"**_ button to display a list of ​​whose type is _**"Measure"**_ and _**"Text"**_ ParametricValues
 
-        + If type is _**"Measure"**_, all values ​​of interpolation described in the MF-JSON standard can be used. e.g., _**"Discrete"**_, _**"Step"**_, _**"Linear"**_ and _**"Regression"**_
+        + If type is _**"Measure"**_, all values ​​of interpolation described in the MovingFeature-JSON standard can be used. e.g., _**"Discrete"**_, _**"Step"**_, _**"Linear"**_ and _**"Regression"**_
         + If type is _**"Text"**_, only _**"Discrete"**_ and _**"Step"**_ values ​​of interpolation can be used.
         + If type is _**"Image"**_, it can be supported by the Image function.
 
@@ -156,7 +156,7 @@ $ node app.js
 
 ## 1.8. Image
 
-- The Image function provides a button for showing images according to the ParametricValues ​​data in temporalProperties of MF-JSON.
+- The Image function provides a button for showing images according to the ParametricValues ​​data in temporalProperties of MovingFeature-JSON.
 
     + It displays image data defined in ParametricValues ​​with an image viewer.
     + Click the _**"IMAGE"**_ button to display the ParametricValues ​​item whose type is _**"Image"**_.
@@ -172,40 +172,38 @@ $ node app.js
 
 ### Text mode
 
-- The Text function provides a button for the MF-JSON document, not the MF-JSON file.
+- The Text function provides a button for the MovingFeature-JSON document, not the MovingFeature-JSON file.
 
-    + When clicking the _**"TEXT"**_ button, users can create or upload MF-JSON via text viewer.
-    + If you click the _**"Upload"**_ button after writing a valid MF-JSON document, it added to the Collection Layer.
+    + When clicking the _**"TEXT"**_ button, users can create or upload MovingFeature-JSON via text viewer.
+    + If you click the _**"Upload"**_ button after writing a valid MovingFeature-JSON document, it added to the Collection Layer.
     + If you click the _**"Reset"**_ button, all data which users wrote in the text viewer is deleted.
 
 ![Text](https://github.com/aistairc/geograsp/blob/stinuum-web/Stinuum%20Web/js/mf-cesium/documentation/image/Text.png)
 
 ***
 
-## 1.10. Server
 
-- The Server function provides a button for getting the MovingFeatureCollection (MF-Collection) data list from MF Server.
 
-    + If clicking the _**"SERVER"**_ button, the browser moves to the data selection page (localhost:8080/dataSelect), where users can select MF-Collection data from the MF server.
-    + If users didn't log in before, the browser moves to log in page (localhost:8080/).
+***
+
+## 2. Stinuum with OGC API - MovingFeatures Server(MF-API Server)
+
+- If users can connect to the MF-Server, Stinuum can get to MF data from MF-Server by [MF-API](https://opengeospatial.github.io/ogcapi-movingfeatures/openapi/openapi-movingfeatures-1.html)
+- The Server function provides a button for getting the MovingFeatureCollection (MovingFeatureCollection) data list from MF Server.
+
+    + If clicking the _**"SERVER"**_ button, the browser moves to the data selection page (localhost:8080/dataSelect), where users can select MovingFeatureCollection data from the MF server.
 
 ![Server](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-1.png)
 
 ***
 
-## 2. Stinuum Server
+## 2.1. Get the MovingFeatureCollection
 
-- If users can connect to the MF-Server, Stinuum can get to MF data from MF-Server by [MF-API](https://github.com/aistairc/mf-api)
+- In the data selection page (localhost:8080/dataSelect), users can communicate with the server to get the MovingFeatureCollection
 
-***
+    + Click the _**"GET MovingFeatureCollection"**_ button.
 
-## 2.1. Get the MF-Collection
-
-- In the data selection page (localhost:8080/dataSelect), users can communicate with the server to get the MF-Collection
-
-    + Click the _**"GET MFCollection"**_ button.
-
-        + Receive the whole data of MovingFeature Collection from MF-Server
+        + Receive the whole data of MovingFeatureCollection from MF-Server
 
     + If it succeeds, the result is added to the bottom table.
 
@@ -213,19 +211,10 @@ $ node app.js
 
 ***
 
-## 2.2. Send the MF-Collection data to the main page
+## 2.2. Send the MovingFeatureCollection data to the main page
 
-- Select one or more columns that users need to get the MovingFeature data and then enter the number of MovingFeatures.
-
-    + The order of the MovingFeature list is ascending order depends on the _**"Number"**_ value.
-
-- The sampling count shall be **5**.
-    
-    + The sampling count means that the number of MovingFeature getting from a selected MF-Collection.
-    + If the count of MoingFeature is over then the sampling count, it gets from the front of the MovingFeature list.
-
-- Click the _**"Send Data"**_ button to sends the selected column values ​​to the main page (localhost:8080/main)
-
+- Select one or more rows that users need to get the MovingFeature data.
+- And then click the _**"Send MovingFeatureCollection"**_ button to sends the selected column values ​​to the main page (localhost:8080/main)
 
 ![server-3](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-3.png)
 
@@ -233,11 +222,11 @@ $ node app.js
 
 ## 2.3. Get MovingFeature list
 
-- Baed on MF-Collection data getting from MF-Server, the main page displays a list of MF-Collection title.
+- Based on MovingFeatureCollection data getting from MF-API Server, the main page displays a list of MovingFeatureCollection title.
 
     + Select one or more the titles and then click the _**"SHOW"**_ button to get the MovingFeature data list.
 
-- Add the MF-Collection data to the Collection Layer (detail describe in 1.2 Layers).
+- Add the MovingFeatureCollection data to the Collection Layer (detail describe in [1.2 Layers](#12-Layers)).
 
 - When users click on an item in the Collection Layer, it adds a list of MovingFeatures in the Feature Layer.
 
@@ -253,6 +242,6 @@ $ node app.js
 
 ## 2.4. Get additional MovingFeatures
 
-- When the _**"ADD"**_ button is clicked, an additional 5 MovingFeatures data are added to the corresponding layer (via the process described in [Get MovingFeature list](#23-Get-MovingFeature-list)).
+- When the _**"ADD"**_ button is clicked, it will fetch the next five pieces of MovingFeature data and add them to the corresponding layer (via the process described in [Get MovingFeature list](#23-Get-MovingFeature-list)).
 
   ![server-5](https://github.com/aistairc/mf-cesium/blob/mf-cesium_api/Stinuum%20Web/documents/image/Server-5.png)
